@@ -1,0 +1,33 @@
+name: Un bug
+description: Quelque chose ne marche pas comme il faut
+labels: ["Bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Le numéro de version
+      description: Il est écrit dans le menu de pause.
+      placeholder: 2026.12.28.1843
+    validations:
+      required: true
+  - type: textarea
+    id: quoi
+    attributes:
+      label: Que s'est-il passé ?
+      description: Où étais-tu, que faisais-tu, et qu'as-tu vu ?
+    validations:
+      required: true
+  - type: textarea
+    id: attendu
+    attributes:
+      label: Que devait-il se passer ?
+  - type: textarea
+    id: refaire
+    attributes:
+      label: Comment le refaire ?
+      description: Les étapes, si tu les connais. Une photo ou une vidéo peut se glisser ici.
+  - type: input
+    id: pc
+    attributes:
+      label: Ton PC
+      description: La carte graphique, et si tu joues au clavier ou à la manette.
