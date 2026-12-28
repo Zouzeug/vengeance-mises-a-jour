@@ -2,7 +2,7 @@
 
 Un jeu de combat réaliste, en français, encore en développement. Tu te bats à pied avec ton escouade, ou à la place du chef dans un blindé Jaguar, sur une planète entière.
 
-Il avance mise à jour par mise à jour. Cette page dit ce qui change et sert à signaler les bugs. Le code du jeu n'est pas ici.
+Il avance mise à jour par mise à jour. Cette page dit ce qui change et sert à signaler les bugs.
 
 ## Ce qui est nouveau
 
